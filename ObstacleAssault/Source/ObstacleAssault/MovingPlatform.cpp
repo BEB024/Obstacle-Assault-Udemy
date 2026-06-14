@@ -16,11 +16,6 @@ void AMovingPlatform::BeginPlay()
 {
 	Super::BeginPlay();
 
-	UE_LOG(LogTemp, Display, TEXT("MovingPlatform BeginPlay First"));
-
-	UE_LOG(LogTemp, Display, TEXT("MovingPlatform BeginPlay Second"));
-
-	UE_LOG(LogTemp, Display, TEXT("MovingPlatform BeginPlay Third"));
 
 }
 
@@ -29,4 +24,8 @@ void AMovingPlatform::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
+	// Increase X position by 1 each frame
+	MyVector.X = MyVector.X + 1;
+	SetActorLocation(MyVector);
 }
+
